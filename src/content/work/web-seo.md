@@ -9,15 +9,47 @@ order: 3
 stage: ochre
 short: Load time 2.1s → 1.1s, +9% conversion
 metric: I merged two design systems, sped up the front end and restructured the site for AI search. Load time 2.1s → 1.1s, weekly traffic +20%, conversion +9%.
+summary: Google’s AI answered people’s legal questions before they reached the firm’s site, and slow pages lost the rest. I rebuilt it to be fast, and easy for AI to quote.
+results: +9% conversion · +20% weekly traffic · load time 2.1s → 1.1s
 problem: Google AI Overviews answered people’s questions before they reached the site, and slow pages lost many of the rest.
 role: I led web design and front end. I merged two design systems into one set of tokens, optimized the front end and restructured the information architecture for AI search.
-stat: '1.1s'
-statLabel: load time, down from 2.1s. Weekly traffic +20%, conversion +9%.
-lesson: '[One honest reflection.]'
-client: Law firm
-platform: Responsive website
-led: Web design, front end
+story:
+  - label: The problem I fell for
+    answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview now filled the first screen, and the few who did click waited 2.1 seconds for the page.'
+    media:
+      - demo: web-seo-fold
+  - label: My role
+    answer: The firm had no one in UX. I was hired for marketing and content, and took on web design and front end, because that’s where we were losing people.
+  - label: What I rebuilt
+    answer: Two design systems were fighting in the code. I merged them into one Figma library with one set of tokens, cut the extra CSS and set rules for every image.
+    media:
+      - demo: web-seo-tokens
+  - label: The call I’m proudest of
+    answer: Write for the reader that arrives first, the AI. I regrouped the site into 7 pillar topics and designed an article template that AI search can quote.
+    media:
+      - demo: web-seo-pillar
+        size: half
+      - demo: web-seo-template
+        size: half
+stat: '+9%'
+statLabel: conversion, more website visitors became clients
+flagItems:
+  - value: 2.1s → 1.1s
+    label: load time (Largest Contentful Paint)
+  - value: '+20%'
+    label: weekly traffic
+flagNote: Measured after launch in GA4, Search Console, Lighthouse and HubSpot. Bounce rate fell from 60% to 40%. The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
+lessonLabel: What I learned
+lesson: A lot of what people felt as bad design was really slow code. Because I could fix the front end myself, the design held up after launch.
+closing: In an interview I’ll walk you through the token merge, the article template and the Lighthouse runs, before and after.
+client: Thomas Wang & Associates, a law firm in Vancouver
+roleTitle: Technical Designer
+led: Web design, front end, information architecture
 team: Team of 3
+teamSub: with the firm’s owner and a marketing consultant, plus a technical advisor
+timeline: Dec 2025 – Apr 2026
+platform: Responsive website
+platformSub: in several languages
 heroDemo: web-seo-overview
 stageImage: /work/web-seo/stage-bg-light.webp
 stageImageDark: /work/web-seo/stage-bg-dark.webp
@@ -25,24 +57,42 @@ stageImageDark: /work/web-seo/stage-bg-dark.webp
 
 ## What went wrong
 
-Google AI Overviews started answering users’ questions before they reached our website, so fewer people clicked through. At the same time, slow page performance made even more users drop off.
+The firm still ranked #1 on Google, and impressions held. But fewer people clicked. Google’s AI Overview now filled the first screen and answered the question before anyone reached the site.
 
-## What I rebuilt
+The few who did click waited 2.1 seconds for the main content. 60% of them left the landing page, and almost no one filled in the contact form.
 
-I merged two design systems into one and unified the design tokens. Then I optimized the front end for performance.
+## My role
 
-[Design system and page-speed screens.]
+I was hired as Marketing & Content Creator. The firm had no one in UX, so I took on web design and front end, working with the firm’s owner, a marketing consultant and a technical advisor.
+
+## What I rebuilt for speed
+
+Two design systems, the theme’s and Elementor’s, styled the same buttons and headings their own way, across several language versions of the site.
+
+- **One library.** I merged them into one Figma component library with one set of design tokens, and removed the CSS they no longer needed.
+- **A lighter front end.** I moved the site to a lighter framework.
+- **Rules for media.** Size limits, WebP images, heavy files on Cloudflare R2, lazy loading below the fold and the hero image loaded first.
+- **Weekly clean-up.** I tracked server data for 2 weeks, then moved the GCP and Cloudflare clean-up from yearly to weekly.
+
+Building a new page went from over 2 days to 1–2 hours.
 
 ## Making the content AI-friendly
 
-I restructured the information architecture so AI search engines could find our articles and feature them in AI Overviews.
+AI search reads the page before people do, so I designed for it.
+
+- **Pillar and cluster.** I regrouped the site into 7 pillar pages. GA4 and search intent showed which blog articles should send readers on to which service pages.
+- **An article template** built from Google’s own guidance: the question as the heading, a Key takeaways box under 150 words, clear H2s to H4s, tables and lists, links between pillars, a “Book a case review” button, and FAQ accordions that add FAQ schema to the page.
 
 ## The numbers
 
-- **2.1s → 1.1s** load time
-- **+20%** weekly traffic
-- **+9%** conversion
+- **+9% conversion:** more website visitors became clients.
+- **+20% weekly traffic.**
+- **2.1s → 1.1s** load time (Largest Contentful Paint).
+- **60% → 40%** bounce rate.
+- **100** on Lighthouse accessibility after the audit fixes.
 
-## What I’d do differently
+The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
 
-[One honest reflection.]
+## What I learned
+
+A lot of what people felt as bad design was really slow code. Because I could fix the front end myself, the design held up after launch. And at a firm with no UX role, solving problems the owner could see in the numbers is how the role came to exist.
