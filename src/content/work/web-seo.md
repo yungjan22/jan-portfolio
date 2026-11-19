@@ -89,7 +89,6 @@ AI search reads the page before people do, so I designed for it.
 - **+20% weekly traffic.**
 - **2.1s → 1.1s** load time (Largest Contentful Paint).
 - **60% → 40%** bounce rate.
-- **100** on Lighthouse accessibility after the audit fixes.
 
 The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
 
