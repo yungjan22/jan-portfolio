@@ -108,13 +108,14 @@ export const about = [
   'I grew up between a designer mom and a colour consultant dad, so I was opening Photoshop and Illustrator by the time I was eight.',
   'That curiosity took me to graphic arts and business at NTNU, then to an MS in Human Centered Design & Engineering at UW. Along the way I realised I care less about how things look and more about why they work.',
   'That’s still how I design. I dig into the why, read the code, and turn messy systems into something people understand the first time. When a team disagrees, I sketch or prototype it so we can test instead of argue.',
-  'And yes, I really do like meetings.',
+  'And yes, I really do love meetings and community.',
 ];
 
 // About gallery: one photo at a time, changing every few seconds.
-// Put photos in public/about/ and set src (e.g. '/about/swim.jpg'). Without src, a labelled placeholder shows.
-export const gallery: { src?: string; alt: string; caption: string }[] = [
-  { alt: 'Open-water swim', caption: 'Finishing a 3,300 m open-water swim' },
-  { alt: 'Plants on a balcony', caption: 'Large-leaf trees and Thai basil on the balcony' },
-  { alt: 'Picnic in a park', caption: 'Picnic season in Vancouver' },
+// Photos live in public/about/. pos sets which part of the photo stays in view when the frame crops it.
+export const gallery: { src?: string; alt: string; caption: string; pos?: string }[] = [
+  { src: '/about/uw-alumni.webp', alt: 'UW alumni dinner in Vancouver', caption: 'Catching up with UW alumni in Vancouver' },
+  { src: '/about/graduation.webp', alt: 'Jan waving in her cap and gown at UW graduation', caption: 'Graduating from UW, MS in Human Centered Design & Engineering', pos: '50% 30%' },
+  { src: '/about/photography.webp', alt: 'Jan with her camera in front of a painted mural', caption: 'Out with my camera, my favourite way to see a city', pos: '50% 55%' },
+  { src: '/about/tjccbc.webp', alt: 'Group photo with the Taiwan Junior Chamber of Commerce in BC', caption: 'With the Taiwan Junior Chamber of Commerce in BC' },
 ];

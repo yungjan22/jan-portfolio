@@ -10,7 +10,7 @@ const { items } = Astro.props;
     {
       items.map((it, i) => (
         <div class:list={['gal__slide', { 'is-on': i === 0 }]} aria-hidden={i === 0 ? 'false' : 'true'}>
-          {it.src ? <img src={it.src} alt={it.alt} loading="lazy" decoding="async" /> : <span class="gal__ph">[Photo · {it.alt}]</span>}
+          {it.src ? <img src={it.src} alt={it.alt} loading="lazy" decoding="async" style={it.pos ? `object-position: ${it.pos}` : undefined} /> : <span class="gal__ph">[Photo · {it.alt}]</span>}
         </div>
       ))
     }

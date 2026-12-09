@@ -7,7 +7,7 @@ export const site = {
   timeZone: 'America/Vancouver',
   url: 'https://jan.bitbypixel.com',
   description:
-    'Jan Chang, a product designer in Vancouver who actually likes meetings. I design things that ship: AI products, B2B SaaS dashboards, web and hardware.',
+    'Jan Chang, a product designer in Vancouver who actually likes meetings and community. I design things that ship: AI products, B2B SaaS dashboards, web and hardware.',
   status: 'Looking for a Product Design role',
   relocation: 'Open to relocation',
   intro: 'Previously, I partnered with GitHub, Microsoft, Wistron, BenQ and AI2 (Allen Institute for AI).',
