@@ -19,9 +19,9 @@ story:
     media:
       - placeholder: 'Image · Google search: AI Overview fills the first screen, the firm’s #1 result below it'
   - label: What I found
-    answer: Search Console showed we hadn’t lost our ranking. We’d lost the click. Lighthouse, GA4 and HubSpot showed the rest, a 2.1-second load, 60% of visitors bouncing and almost no one filling in the form.
+    answer: We hadn’t lost our ranking, we’d lost the click. And our best clients weren’t browsing. Many searched in the daytime from the airport, some just held at customs, or from a downtown hotel, then walked in. People overseas found us too, but they weren’t clients we could serve.
     media:
-      - placeholder: 'Image · the audit: Search Console, Lighthouse, GA4 and HubSpot before the rebuild'
+      - placeholder: 'Image · who searches: at the airport, at a downtown hotel, overseas'
   - label: My role
     answer: The firm had no one in UX. I was hired for marketing and content, and took on web design and front end, because that’s where we were losing people.
   - label: What I rebuilt
@@ -68,6 +68,8 @@ The few who did click waited 2.1 seconds for the main content. 60% of them left 
 ## What I found
 
 Search Console showed the firm hadn’t lost its ranking. It had lost the click. Lighthouse measured a 2.1-second load for the main content, GA4 showed 60% of visitors leaving the landing page, and HubSpot showed almost no one filling in the contact form. The old site also had no semantic tags or structured data for AI search to read.
+
+The data also showed who our clients really were. Most visits came in the daytime. Many new clients searched from the airport, some right after being held at customs, or from a downtown hotel after check-in, then walked over. Plenty of people overseas found the site too, but they usually weren’t clients the firm could serve.
 
 ## My role
 
