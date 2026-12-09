@@ -9,48 +9,48 @@ order: 3
 stage: ochre
 short: Conversion rate 4% → 9%, load time 2.1s → 1.1s
 metric: I merged two design systems, sped up the front end and restructured the site for AI search. Conversion rate 4% → 9%, weekly users 851 → 1,795, load time 2.1s → 1.1s.
-summary: Google’s AI answered people’s legal questions before they reached the firm’s site, and slow pages lost the rest. I rebuilt it to be fast, and easy for AI to quote.
+summary: Google’s AI answered legal questions before people reached the firm’s site, and slow pages lost the rest. I made it fast, and easy for AI to quote.
 results: Conversion rate 4% → 9% · weekly users 851 → 1,795 · load time 2.1s → 1.1s
 problem: Google AI Overviews answered people’s questions before they reached the site, and slow pages lost many of the rest.
 role: I led web design and front end. I merged two design systems into one set of tokens, optimized the front end and restructured the information architecture for AI search.
 story:
   - label: The problem I fell for
-    answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview now filled the first screen, and the few who did click waited 2.1 seconds for the page.'
+    answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview filled the first screen, and our page took 2.1 seconds to load.'
     media:
       - placeholder: 'Image · Google search: AI Overview fills the first screen, the firm’s #1 result below it'
   - label: What I found
-    answer: We hadn’t lost our ranking, we’d lost the click. And our best clients weren’t browsing. Many searched in the daytime from the airport, some just held at customs, or from a downtown hotel, then walked in. People overseas found us too, but they weren’t clients we could serve.
+    answer: We hadn’t lost our ranking, we’d lost the click. Our best clients searched by day from the airport, some just held at customs, or a downtown hotel, then walked in. Searchers overseas weren’t our clients.
     media:
       - placeholder: 'Image · who searches: at the airport, at a downtown hotel, overseas'
   - label: My role
-    answer: The firm had no one in UX. I was hired for marketing and content, and took on web design and front end, because that’s where we were losing people.
+    answer: The firm had no UX designer. Hired for marketing, I took on web design and front end, where we were losing people.
   - label: What I rebuilt
-    answer: 'The owner’s biggest fear was losing our ranking if we changed the theme. So I rebuilt on a staging site, used AI to audit the code, and moved only once nothing was lost. Then I merged two design systems into one Figma library with one set of tokens.'
+    answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost. Then I merged two design systems into one set of tokens.
     media:
       - placeholder: 'Image · two design systems merged into one Figma library'
   - label: The call I’m proudest of
-    answer: Write for the reader that arrives first, the AI. I regrouped the site into 7 pillar topics and designed an article template AI search can quote. Every article sends readers on to a service page with “Book a case review”.
+    answer: Write for the first reader, the AI. I regrouped the site into 7 pillar topics and made an article template AI can quote, ending in “Book a case review”.
     media:
       - placeholder: 'Image · pillar and cluster map'
         size: half
       - placeholder: 'Image · article template: Key takeaways, FAQ, “Book a case review”'
         size: half
 stat: 4% → 9%
-statLabel: conversion rate, website visitors who became clients (HubSpot, March to May 2026)
+statLabel: of visitors became clients, March to May 2026 (HubSpot)
 flagItems:
   - value: 2.1s → 1.1s
-    label: load time (Largest Contentful Paint)
+    label: load time (LCP)
   - value: 851 → 1,795
-    label: weekly active users in 8 weeks (GA4)
-flagNote: Measured after launch in GA4, Search Console, Lighthouse and HubSpot. Bounce rate fell from 60% to 40%. The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
+    label: weekly users in 8 weeks (GA4)
+flagNote: Bounce rate fell from 60% to 40%. The site now appears in AI Overviews and People Also Ask, and HubSpot traces new leads to AI referrals.
 lessonLabel: What I’d do differently
-lesson: Our brand orange (#cc8800) on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
-closing: In an interview I’ll walk you through the token merge, the article template and the Lighthouse runs, before and after.
+lesson: Our brand orange on white fails contrast (about 3:1, text needs 4.5:1). The owner kept it, so I used navy and white where I could. Next time I’d show what it does to readers, not just the ratio.
+closing: In an interview I’ll show you the token merge, the article template and the Lighthouse runs.
 client: Thomas Wang & Associates, a law firm in Vancouver
 roleTitle: Technical Designer
 led: Web design, front end, information architecture
 team: Team of 3
-teamSub: with the firm’s owner and a marketing consultant, plus a technical advisor
+teamSub: the owner, a marketing consultant and a technical advisor
 timeline: Dec 2025 – Apr 2026
 platform: Responsive website
 platformSub: in several languages
