@@ -17,19 +17,23 @@ story:
   - label: The problem I fell for
     answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview now filled the first screen, and the few who did click waited 2.1 seconds for the page.'
     media:
-      - demo: web-seo-fold
+      - placeholder: 'Image · Google search: AI Overview fills the first screen, the firm’s #1 result below it'
+  - label: What I found
+    answer: Search Console showed we hadn’t lost our ranking. We’d lost the click. Lighthouse, GA4 and HubSpot showed the rest, a 2.1-second load, 60% of visitors bouncing and almost no one filling in the form.
+    media:
+      - placeholder: 'Image · the audit: Search Console, Lighthouse, GA4 and HubSpot before the rebuild'
   - label: My role
     answer: The firm had no one in UX. I was hired for marketing and content, and took on web design and front end, because that’s where we were losing people.
   - label: What I rebuilt
-    answer: Two design systems were fighting in the code. I merged them into one Figma library with one set of tokens, cut the extra CSS and set rules for every image.
+    answer: 'The owner’s biggest fear was losing our ranking if we changed the theme. So I [HOW I PROTECTED THE RANKING], and merged two design systems into one Figma library with one set of tokens.'
     media:
-      - demo: web-seo-tokens
+      - placeholder: 'Image · two design systems merged into one Figma library'
   - label: The call I’m proudest of
-    answer: Write for the reader that arrives first, the AI. I regrouped the site into 7 pillar topics and designed an article template that AI search can quote.
+    answer: Write for the reader that arrives first, the AI. I regrouped the site into 7 pillar topics and designed an article template AI search can quote. Every article sends readers on to a service page with “Book a case review”.
     media:
-      - demo: web-seo-pillar
+      - placeholder: 'Image · pillar and cluster map'
         size: half
-      - demo: web-seo-template
+      - placeholder: 'Image · article template: Key takeaways, FAQ, “Book a case review”'
         size: half
 stat: '+9%'
 statLabel: conversion, more website visitors became clients
@@ -39,8 +43,8 @@ flagItems:
   - value: '+20%'
     label: weekly traffic
 flagNote: Measured after launch in GA4, Search Console, Lighthouse and HubSpot. Bounce rate fell from 60% to 40%. The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
-lessonLabel: What I learned
-lesson: A lot of what people felt as bad design was really slow code. Because I could fix the front end myself, the design held up after launch.
+lessonLabel: What I’d do differently
+lesson: Our brand orange (#cc8800) on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
 closing: In an interview I’ll walk you through the token merge, the article template and the Lighthouse runs, before and after.
 client: Thomas Wang & Associates, a law firm in Vancouver
 roleTitle: Technical Designer
@@ -61,11 +65,17 @@ The firm still ranked #1 on Google, and impressions held. But fewer people click
 
 The few who did click waited 2.1 seconds for the main content. 60% of them left the landing page, and almost no one filled in the contact form.
 
+## What I found
+
+Search Console showed the firm hadn’t lost its ranking. It had lost the click. Lighthouse measured a 2.1-second load for the main content, GA4 showed 60% of visitors leaving the landing page, and HubSpot showed almost no one filling in the contact form. The old site also had no semantic tags or structured data for AI search to read.
+
 ## My role
 
 I was hired as Marketing & Content Creator. The firm had no one in UX, so I took on web design and front end, working with the firm’s owner, a marketing consultant and a technical advisor.
 
 ## What I rebuilt for speed
+
+The owner’s biggest fear was losing our ranking if we changed the theme. So I [HOW I PROTECTED THE RANKING].
 
 Two design systems, the theme’s and Elementor’s, styled the same buttons and headings their own way, across several language versions of the site.
 
@@ -81,7 +91,7 @@ Building a new page went from over 2 days to 1–2 hours.
 AI search reads the page before people do, so I designed for it.
 
 - **Pillar and cluster.** I regrouped the site into 7 pillar pages. GA4 and search intent showed which blog articles should send readers on to which service pages.
-- **An article template** built from Google’s own guidance: the question as the heading, a Key takeaways box under 150 words, clear H2s to H4s, tables and lists, links between pillars, a “Book a case review” button, and FAQ accordions that add FAQ schema to the page.
+- **An article template** built from Google’s own guidance, so every article also sends readers on to the right service page: the question as the heading, a Key takeaways box under 150 words, clear H2s to H4s, tables and lists, links between pillars, a “Book a case review” button, and FAQ accordions that add FAQ schema to the page.
 
 ## The numbers
 
@@ -91,6 +101,10 @@ AI search reads the page before people do, so I designed for it.
 - **60% → 40%** bounce rate.
 
 The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
+
+## What I’d do differently
+
+Our brand orange (#cc8800) on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
 
 ## What I learned
 
