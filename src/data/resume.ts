@@ -20,7 +20,7 @@ export const jobs: Entry[] = [
     role: 'Technical Designer',
     years: '2025–now',
     place: 'Vancouver',
-    what: 'Rebuilt a law firm’s site for speed and AI search: 2.1s → 1.1s load, +20% weekly traffic, +9% conversion.',
+    what: 'Rebuilt a law firm’s site for speed and AI search: 2.1s → 1.1s load, conversion rate 4% → 9%.',
     logo: '/logos/twa.webp',
   },
   {

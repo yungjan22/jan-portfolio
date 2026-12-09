@@ -7,10 +7,10 @@ year: '2026'
 tag: Live
 order: 3
 stage: ochre
-short: Load time 2.1s → 1.1s, +9% conversion
-metric: I merged two design systems, sped up the front end and restructured the site for AI search. Load time 2.1s → 1.1s, weekly traffic +20%, conversion +9%.
+short: Conversion rate 4% → 9%, load time 2.1s → 1.1s
+metric: I merged two design systems, sped up the front end and restructured the site for AI search. Conversion rate 4% → 9%, weekly users 851 → 1,795, load time 2.1s → 1.1s.
 summary: Google’s AI answered people’s legal questions before they reached the firm’s site, and slow pages lost the rest. I rebuilt it to be fast, and easy for AI to quote.
-results: +9% conversion · +20% weekly traffic · load time 2.1s → 1.1s
+results: Conversion rate 4% → 9% · weekly users 851 → 1,795 · load time 2.1s → 1.1s
 problem: Google AI Overviews answered people’s questions before they reached the site, and slow pages lost many of the rest.
 role: I led web design and front end. I merged two design systems into one set of tokens, optimized the front end and restructured the information architecture for AI search.
 story:
@@ -25,7 +25,7 @@ story:
   - label: My role
     answer: The firm had no one in UX. I was hired for marketing and content, and took on web design and front end, because that’s where we were losing people.
   - label: What I rebuilt
-    answer: 'The owner’s biggest fear was losing our ranking if we changed the theme. So I [HOW I PROTECTED THE RANKING], and merged two design systems into one Figma library with one set of tokens.'
+    answer: 'The owner’s biggest fear was losing our ranking if we changed the theme. So I rebuilt on a staging site, used AI to audit the code, and moved only once nothing was lost. Then I merged two design systems into one Figma library with one set of tokens.'
     media:
       - placeholder: 'Image · two design systems merged into one Figma library'
   - label: The call I’m proudest of
@@ -35,13 +35,13 @@ story:
         size: half
       - placeholder: 'Image · article template: Key takeaways, FAQ, “Book a case review”'
         size: half
-stat: '+9%'
-statLabel: conversion, more website visitors became clients
+stat: 4% → 9%
+statLabel: conversion rate, website visitors who became clients (HubSpot, March to May 2026)
 flagItems:
   - value: 2.1s → 1.1s
     label: load time (Largest Contentful Paint)
-  - value: '+20%'
-    label: weekly traffic
+  - value: 851 → 1,795
+    label: weekly active users in 8 weeks (GA4)
 flagNote: Measured after launch in GA4, Search Console, Lighthouse and HubSpot. Bounce rate fell from 60% to 40%. The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
 lessonLabel: What I’d do differently
 lesson: Our brand orange (#cc8800) on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
@@ -75,7 +75,7 @@ I was hired as Marketing & Content Creator. The firm had no one in UX, so I took
 
 ## What I rebuilt for speed
 
-The owner’s biggest fear was losing our ranking if we changed the theme. So I [HOW I PROTECTED THE RANKING].
+The owner’s biggest fear was losing our ranking if we changed the theme. So I rebuilt the site on a staging copy, used AI to audit the code, and checked everything before we moved, so no content or data was lost.
 
 Two design systems, the theme’s and Elementor’s, styled the same buttons and headings their own way, across several language versions of the site.
 
@@ -95,8 +95,8 @@ AI search reads the page before people do, so I designed for it.
 
 ## The numbers
 
-- **+9% conversion:** more website visitors became clients.
-- **+20% weekly traffic.**
+- **Conversion rate 4% → 9%** (HubSpot, March to May 2026): more website visitors became clients.
+- **Weekly active users 851 → 1,795** in 8 weeks (GA4).
 - **2.1s → 1.1s** load time (Largest Contentful Paint).
 - **60% → 40%** bounce rate.
 
