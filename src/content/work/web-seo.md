@@ -33,8 +33,10 @@ story:
         alt: A hotel room downtown
         size: third
         caption: At a downtown hotel
+  - label: Earning the owner’s trust
+    answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost.
   - label: What I rebuilt
-    answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost. Then I merged two design systems into one set of tokens.
+    answer: Two design systems were fighting in the code. I merged them into one Figma library with one set of tokens, cut the extra CSS and set rules for every image.
     media:
       - src: /work/web-seo/figma-library.webp
         alt: 'The merged Figma library: shared icon assets, Primary colour variables from 50 to 700 with #CC8800 at 500, and typography variables for desktop and mobile'
