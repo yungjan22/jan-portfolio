@@ -64,7 +64,7 @@ const work = defineCollection({
           // Who said it, when the answer is a quote: shown under it with a small photo
           quoteBy: z.object({ name: z.string(), role: z.string().optional(), photo: z.string().optional(), url: z.string().optional() }).optional(),
           media: z
-            .array(z.object({ src: z.string().optional(), alt: z.string().optional(), demo: z.string().optional(), video: z.string().optional(), placeholder: z.string().optional(), size: z.enum(['full', 'half']).optional() }))
+            .array(z.object({ src: z.string().optional(), alt: z.string().optional(), demo: z.string().optional(), video: z.string().optional(), placeholder: z.string().optional(), size: z.enum(['full', 'half', 'third']).optional(), caption: z.string().optional() }))
             .optional(),
         }),
       )

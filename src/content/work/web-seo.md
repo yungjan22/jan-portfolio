@@ -21,7 +21,18 @@ story:
   - label: What I found
     answer: We hadn’t lost our ranking, we’d lost the click. Our best clients searched by day, at the airport, just held at customs, or at a downtown hotel. Then they called, in a hurry to book a time.
     media:
-      - demo: web-seo-who
+      - src: /work/web-seo/who-airport.webp
+        alt: A traveller waiting alone at an airport gate
+        size: third
+        caption: At the airport
+      - src: /work/web-seo/who-customs.webp
+        alt: A desk phone by a window
+        size: third
+        caption: Just held at customs
+      - src: /work/web-seo/who-hotel.webp
+        alt: A hotel room downtown
+        size: third
+        caption: At a downtown hotel
   - label: My role
     answer: The firm had no UX designer. Hired for marketing, I took on web design and front end, where we were losing people.
   - label: What I rebuilt

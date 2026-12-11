@@ -10,12 +10,11 @@ import SparkSelect from './SparkSelect.astro';
 import SparkLevel from './SparkLevel.astro';
 import WebSeoFold from './WebSeoFold.astro';
 import WebSeoAiRun from './WebSeoAiRun.astro';
-import WebSeoWho from './WebSeoWho.astro';
 import WebSeoTokens from './WebSeoTokens.astro';
 import WebSeoPillar from './WebSeoPillar.astro';
 import WebSeoTemplate from './WebSeoTemplate.astro';
 
-const demos = { 'spark-logo': SparkLogo, 'qin-defect-chart': QinDefectChart, 'web-seo-overview': WebSeoOverview, 'qin-alert': QinAlert, 'spark-modes': SparkModes, 'spark-select': SparkSelect, 'spark-level': SparkLevel, 'web-seo-fold': WebSeoFold, 'web-seo-ai-run': WebSeoAiRun, 'web-seo-who': WebSeoWho, 'web-seo-tokens': WebSeoTokens, 'web-seo-pillar': WebSeoPillar, 'web-seo-template': WebSeoTemplate } as const;
+const demos = { 'spark-logo': SparkLogo, 'qin-defect-chart': QinDefectChart, 'web-seo-overview': WebSeoOverview, 'qin-alert': QinAlert, 'spark-modes': SparkModes, 'spark-select': SparkSelect, 'spark-level': SparkLevel, 'web-seo-fold': WebSeoFold, 'web-seo-ai-run': WebSeoAiRun, 'web-seo-tokens': WebSeoTokens, 'web-seo-pillar': WebSeoPillar, 'web-seo-template': WebSeoTemplate } as const;
 export type DemoName = keyof typeof demos;
 
 interface Props {
