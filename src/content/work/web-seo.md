@@ -17,7 +17,7 @@ story:
   - label: The problem I fell for
     answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview filled the first screen, and our page took 2.1 seconds to load.'
     media:
-      - placeholder: 'Image · Google search: AI Overview fills the first screen, the firm’s #1 result below it'
+      - demo: web-seo-ai-run
   - label: What I found
     answer: We hadn’t lost our ranking, we’d lost the click. Our best clients searched by day from the airport, some just held at customs, or a downtown hotel, then walked in. Searchers overseas weren’t our clients.
     media:

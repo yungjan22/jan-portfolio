@@ -1,0 +1,188 @@
+---
+// Web SEO problem, full row, animated. A search for a customs-detention question:
+// the query types in, three dots think, the AI Overview header appears, its answer
+// streams in line by line while source cards appear on the right, and the firm's
+// #1 result only peeks in at the bottom edge. Loops while in view; reduced motion
+// shows the finished state. Background photo is Jan's (problem-bg.webp).
+// The answer text is paraphrased from a real AI Overview Jan captured in Dec 2026.
+const query = 'Detained after entering customs';
+const lines = [
+  { text: 'If you’re detained by the ', link: 'Canada Border Services Agency', rest: ' after entering customs, ' },
+  { hl: 'you have the right to know why you’re held and to contact a lawyer.' },
+  { text: 'Under the ', link: 'Immigration and Refugee Protection Act', rest: ', a review follows within 48 hours.' },
+];
+const bullets = [
+  { b: 'Customs checks:', t: ' officers can hold travellers over goods or documents.' },
+  { b: 'Admissibility:', t: ' a past record or unclear status can lead to detention.' },
+];
+const sources = [
+  { site: 'travel.gc.ca', title: 'A guide for Canadians detained abroad', gov: true },
+  { site: 'cbsa-asfc.gc.ca', title: 'Information for people detained at the border', gov: true },
+  { site: 'Another law firm', title: 'Do I have to declare a record at the border?' },
+];
+---
+<div class="ar" data-ar-play style="--ar-bg: url('/work/web-seo/problem-bg.webp')">
+  <div class="ar-win" role="img" aria-label={`A search for "${query}". Google's AI Overview answers first, with government and competitor sources beside it. The firm's number 1 result only shows at the bottom edge.`}>
+    <div class="ar-field" aria-hidden="true">
+      <svg class="ar-mag" viewBox="0 0 16 16" width="16" height="16"><circle cx="7" cy="7" r="5" /><path d="M11 11l3.5 3.5" /></svg>
+      <span class="ar-q" data-ar-q data-full={query}>{query}</span><span class="ar-caret"></span>
+    </div>
+
+    <div class="ar-body" aria-hidden="true">
+      <div class="ar-main">
+        <div class="ar-dots"><i></i><i></i><i></i></div>
+        <p class="ar-head">
+          <svg class="ar-star" viewBox="0 0 20 20" width="18" height="18"><path d="M10 0c.9 5.4 4.6 9.1 10 10-5.4.9-9.1 4.6-10 10-.9-5.4-4.6-9.1-10-10C5.4 9.1 9.1 5.4 10 0z" /></svg>
+          AI Overview
+        </p>
+        <p class="ar-text">
+          {lines.map((l, i) => (
+            <>
+              <span class="ar-line" style={`--i:${i}`}>
+                {l.text}{l.link && <u>{l.link}</u>}{l.rest}{l.hl && <mark>{l.hl}</mark>}
+              </span>{' '}
+            </>
+          ))}
+        </p>
+        <p class="ar-sub" style={`--i:${lines.length}`}>Why detention happens at customs</p>
+        <ul class="ar-bul">
+          {bullets.map((x, i) => <li style={`--i:${lines.length + 1 + i}`}><b>{x.b}</b>{x.t}</li>)}
+        </ul>
+      </div>
+      <ul class="ar-src">
+        {sources.map((s, i) => (
+          <li style={`--i:${i}`}>
+            <span class="ar-site"><b class:list={['ar-fav', { 'ar-fav--gov': s.gov }]}></b>{s.site}</span>
+            <span class="ar-title">{s.title}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="ar-firm" aria-hidden="true">
+      <span class="ar-rank">#1</span><b class="ar-fav ar-fav--firm"></b><span>Law firm</span>
+      <span class="ar-firm-note">still #1, below all of this</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ar {
+    height: 460px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 36px 56px;
+    background: var(--stage) var(--ar-bg) center / cover no-repeat; font-family: var(--font-sans); color: var(--ink);
+  }
+  :global(:root[data-theme='dark']) .ar { background-blend-mode: multiply; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .ar { background-blend-mode: multiply; } }
+
+  .ar-win {
+    position: relative; width: 100%; max-width: 680px; height: 100%; overflow: hidden;
+    padding: 18px 22px 0; border-radius: 14px; background: var(--chart-card); border: 1px solid var(--chart-card-line);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  }
+  .ar-field {
+    display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 16px; border-radius: 20px;
+    background: var(--chart-chip); border: 1px solid var(--chart-card-line); font-size: 14px; font-weight: 500;
+  }
+  .ar-mag { flex: none; fill: none; stroke: var(--chart-muted); stroke-width: 1.6; stroke-linecap: round; }
+  .ar-caret { width: 1.5px; height: 18px; margin-left: 1px; background: var(--ink); opacity: 0; }
+  [data-step='1'] .ar-caret { animation: ar-blink 0.8s steps(1) infinite; }
+
+  .ar-body { display: grid; grid-template-columns: 1fr 200px; gap: 22px; margin-top: 18px; }
+  .ar-main { position: relative; min-width: 0; }
+
+  /* Step 2: three dots think. */
+  .ar-dots { position: absolute; top: 4px; left: 2px; display: flex; gap: 5px; opacity: 0; transition: opacity 200ms ease; }
+  .ar-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--chart-1); }
+  [data-step='2'] .ar-dots { opacity: 1; }
+  [data-step='2'] .ar-dots i { animation: ar-bounce 0.9s ease-in-out infinite; }
+  .ar-dots i:nth-child(2) { animation-delay: 0.15s !important; }
+  .ar-dots i:nth-child(3) { animation-delay: 0.3s !important; }
+
+  /* Step 3: header. Step 4: text lines and sources. */
+  .ar-head { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; opacity: 0; }
+  .ar-star { fill: var(--chart-1); transform: scale(0.4) rotate(-90deg); }
+  [data-step='3'] .ar-head, [data-step='4'] .ar-head, [data-step='5'] .ar-head { opacity: 1; transition: opacity 300ms ease; }
+  [data-step='3'] .ar-star { transition: transform 500ms cubic-bezier(.2,.8,.2,1); }
+  [data-step='3'] .ar-star, [data-step='4'] .ar-star, [data-step='5'] .ar-star { transform: none; }
+
+  .ar-text { margin-top: 10px; font-size: 14px; line-height: 1.55; }
+  .ar-line, .ar-sub, .ar-bul li { opacity: 0; }
+  .ar-line { display: inline; }
+  .ar-text u { color: var(--chart-1); text-underline-offset: 2px; }
+  .ar-text mark { color: inherit; background: color-mix(in srgb, var(--chart-1) 22%, transparent); padding: 1px 0; }
+  [data-step='4'] :is(.ar-line, .ar-sub, .ar-bul li), [data-step='5'] :is(.ar-line, .ar-sub, .ar-bul li) { opacity: 1; }
+  [data-step='4'] :is(.ar-line, .ar-sub, .ar-bul li) { transition: opacity 500ms ease; transition-delay: calc(var(--i) * 550ms); }
+  .ar-sub { margin-top: 14px; font-size: 15px; font-weight: 600; }
+  .ar-bul { margin: 8px 0 0; padding-left: 18px; font-size: 14px; line-height: 1.5; display: flex; flex-direction: column; gap: 6px; }
+
+  .ar-src { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .ar-src li {
+    display: flex; flex-direction: column; gap: 3px; padding: 9px 11px; border-radius: 10px;
+    background: var(--chart-chip); border: 1px solid var(--chart-card-line);
+    opacity: 0; transform: translateY(6px);
+  }
+  [data-step='4'] .ar-src li, [data-step='5'] .ar-src li { opacity: 1; transform: none; }
+  [data-step='4'] .ar-src li { transition: opacity 400ms ease, transform 400ms ease; transition-delay: calc(200ms + var(--i) * 500ms); }
+  .ar-site { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--chart-muted); }
+  .ar-title { font-size: 12.5px; font-weight: 600; line-height: 1.3; }
+  .ar-fav { width: 12px; height: 12px; flex: none; border-radius: 50%; background: var(--chart-muted); }
+  .ar-fav--gov { background: var(--chart-2); }
+  .ar-fav--firm { background: var(--ember); }
+
+  /* Step 5: the firm's #1 result peeks in at the bottom edge. */
+  .ar-firm {
+    position: absolute; left: 22px; right: 22px; bottom: -6px; display: flex; align-items: center; gap: 8px;
+    padding: 12px 0 18px; border-top: 1.5px dashed var(--chart-2); font-size: 13px; font-weight: 600;
+    opacity: 0; transform: translateY(14px);
+  }
+  [data-step='5'] .ar-firm { transition: opacity 500ms ease, transform 500ms ease; }
+  .ar-rank { font-weight: 700; }
+  .ar-firm-note { margin-left: auto; font-size: 11.5px; font-weight: 600; color: var(--chart-accent-text); }
+  [data-step='5'] .ar-firm { opacity: 1; transform: none; }
+
+  @keyframes ar-blink { 50% { opacity: 1; } }
+  @keyframes ar-bounce { 0%, 100% { transform: translateY(0); opacity: 0.45; } 40% { transform: translateY(-5px); opacity: 1; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ar * { transition: none !important; animation: none !important; }
+  }
+  @media (max-width: 899px) {
+    .ar { height: auto; padding: 28px 16px; }
+    .ar-win { height: auto; padding-bottom: 4px; }
+    .ar-firm { position: relative; left: auto; right: auto; bottom: auto; margin-top: 14px; padding-bottom: 14px; }
+    .ar-body { grid-template-columns: 1fr; gap: 14px; }
+    .ar-src li:nth-child(3) { display: none; }
+  }
+</style>
+
+<script>
+  // Timeline: type the query (1), dots (2), header (3), text + sources (4), firm peeks (5),
+  // hold, then start over. Runs only while in view; reduced motion jumps to step 5.
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll<HTMLElement>('[data-ar-play]').forEach((el) => {
+    const q = el.querySelector<HTMLElement>('[data-ar-q]')!;
+    const full = q.dataset.full || '';
+    let timers: number[] = [];
+    let running = false;
+    const at = (ms: number, fn: () => void) => timers.push(window.setTimeout(fn, ms));
+    const set = (n: number) => { el.dataset.step = String(n); };
+    const finish = () => { q.textContent = full; set(5); };
+    const run = () => {
+      timers.forEach(clearTimeout); timers = [];
+      set(1); q.textContent = '';
+      for (let k = 1; k <= full.length; k++) at(200 + k * 45, () => { q.textContent = full.slice(0, k); });
+      const typed = 200 + full.length * 45 + 300;
+      at(typed, () => set(2));
+      at(typed + 1600, () => set(3));
+      at(typed + 2200, () => set(4));
+      at(typed + 5600, () => set(5));
+      at(typed + 9800, run);
+    };
+    finish();
+    new IntersectionObserver(([e]) => {
+      if (still.matches) return finish();
+      if (e.isIntersecting && !running) { running = true; run(); }
+      else if (!e.isIntersecting && running) { running = false; timers.forEach(clearTimeout); timers = []; finish(); }
+    }, { threshold: 0.4 }).observe(el);
+  });
+</script>
