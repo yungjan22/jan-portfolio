@@ -19,7 +19,7 @@ story:
     media:
       - demo: web-seo-ai-run
   - label: What I found
-    answer: 'Our best clients searched in a hurry: at the airport, just held at customs, or at a downtown hotel. Then they called to book a time. That rushed, they took the AI’s answer and never clicked.'
+    answer: 'Our best clients searched in a hurry: at the airport, just held at customs, or just settled at a downtown hotel. Then they called to book a time. That rushed, they clicked what the AI suggested, a government site or another law firm, and never scrolled down to us at #1.'
     media:
       - src: /work/web-seo/who-airport.webp
         alt: A traveller waiting alone at an airport gate
@@ -81,7 +81,7 @@ The few who did click waited 2.1 seconds for the main content. 60% of them left 
 
 Search Console showed the firm hadn’t lost its ranking. It had lost the click. Lighthouse measured a 2.1-second load for the main content, GA4 showed 60% of visitors leaving the landing page, and HubSpot showed almost no one filling in the contact form. The old site also had no semantic tags or structured data for AI search to read.
 
-The data also showed who our clients really were. Most visits came in the daytime. Many new clients searched from the airport, some right after being held at customs, or from a downtown hotel after check-in. Then they called the firm, in a hurry to book a time.
+The data also showed who our clients really were. Most visits came in the daytime. Many new clients searched from the airport, some right after being held at customs, or from a downtown hotel after check-in. Then they called the firm, in a hurry to book a time. They did click, but only on what the AI suggested, a government site or another law firm. Few scrolled down to the firm’s #1 result.
 
 ## My role
 
