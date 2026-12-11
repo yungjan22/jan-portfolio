@@ -19,7 +19,7 @@ story:
     media:
       - demo: web-seo-ai-run
   - label: What I found
-    answer: 'Our best clients searched in a hurry: at the airport, just held at customs, or just settled at a downtown hotel. Then they called to book a time. That rushed, they clicked what the AI suggested, a government site or another law firm, and never scrolled down to us at #1.'
+    answer: 'Our best clients searched in a hurry: at the airport, just held at customs, or just checked into a downtown hotel. They clicked what the AI suggested and never scrolled down to us at #1.'
     media:
       - src: /work/web-seo/who-airport.webp
         alt: A traveller waiting alone at an airport gate
