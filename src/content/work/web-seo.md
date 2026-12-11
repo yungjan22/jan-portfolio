@@ -38,7 +38,8 @@ story:
   - label: What I rebuilt
     answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost. Then I merged two design systems into one set of tokens.
     media:
-      - placeholder: 'Image · two design systems merged into one Figma library'
+      - src: /work/web-seo/figma-library.webp
+        alt: 'The merged Figma library: shared icon assets, Primary colour variables from 50 to 700 with #CC8800 at 500, and typography variables for desktop and mobile'
   - label: The call I’m proudest of
     answer: Write for the first reader, the AI. I regrouped the site into 7 pillar topics and made an article template AI can quote, ending in “Book a case review”.
     media:
