@@ -36,16 +36,23 @@ story:
   - label: Earning the owner’s trust
     answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost.
   - label: What I rebuilt
-    answer: Two design systems were fighting in the code. I merged them into one Figma library with one set of tokens, cut the extra CSS and set rules for every image.
+    answer: People in a hurry won’t wait 2.1 seconds. Two design systems were bloating every page, so I merged them into one set of tokens, cut the extra CSS and set rules for every image. Pages now load in about half the time.
     media:
       - src: /work/web-seo/figma-library.webp
         alt: 'The merged Figma library: shared icon assets, Primary colour variables from 50 to 700 with #CC8800 at 500, and typography variables for desktop and mobile'
   - label: The call I’m proudest of
-    answer: Write for the first reader, the AI. I regrouped the site into 7 pillar topics and made an article template AI can quote, ending in “Book a case review”.
+    answer: Write for the first reader, the AI. I regrouped the site into 7 pillar topics and made an article template AI can quote.
     media:
       - placeholder: 'Image · pillar and cluster map'
         size: half
-      - placeholder: 'Image · article template: Key takeaways, FAQ, “Book a case review”'
+      - placeholder: 'Image · article template: Key takeaways, headings, FAQ'
+        size: half
+  - label: Turning readers into clients
+    answer: Most clients called, so I pinned our phone number to the top bar. Many would rather not talk, so every article also has a contact form halfway and at the end.
+    media:
+      - placeholder: 'Image · phone number pinned in the top bar (mobile)'
+        size: half
+      - placeholder: 'Image · contact form inside an article'
         size: half
 stat: 4% → 9%
 statLabel: of visitors became clients, March to May 2026 (HubSpot)
@@ -106,6 +113,10 @@ AI search reads the page before people do, so I designed for it.
 
 - **Pillar and cluster.** I regrouped the site into 7 pillar pages. GA4 and search intent showed which blog articles should send readers on to which service pages.
 - **An article template** built from Google’s own guidance, so every article also sends readers on to the right service page: the question as the heading, a Key takeaways box under 150 words, clear H2s to H4s, tables and lists, links between pillars, a “Book a case review” button, and FAQ accordions that add FAQ schema to the page.
+
+## Turning readers into clients
+
+Most new clients phoned the firm, so I pinned the phone number to the top bar on every page. Plenty of people would rather not talk on the phone, so every article also has a contact form halfway through and at the end, and the firm calls them back. GA4 showed which articles led to which services, so each one points readers to the right service page.
 
 ## The numbers
 
