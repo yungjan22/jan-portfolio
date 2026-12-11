@@ -19,7 +19,7 @@ story:
     media:
       - demo: web-seo-ai-run
   - label: What I found
-    answer: We hadn’t lost our ranking, we’d lost the click. Our best clients searched by day, at the airport, just held at customs, or at a downtown hotel. Then they called, in a hurry to book a time.
+    answer: 'Our best clients searched in a hurry: at the airport, just held at customs, or at a downtown hotel. Then they called to book a time. That rushed, they took the AI’s answer and never clicked.'
     media:
       - src: /work/web-seo/who-airport.webp
         alt: A traveller waiting alone at an airport gate
