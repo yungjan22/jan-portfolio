@@ -9,7 +9,7 @@ order: 3
 stage: ochre
 short: Conversion rate 4% → 9%, load time 2.1s → 1.1s
 metric: I merged two design systems, sped up the front end and restructured the site for AI search. Conversion rate 4% → 9%, weekly users 851 → 1,795, load time 2.1s → 1.1s.
-summary: Google’s AI answered legal questions before people reached the firm’s site, and slow pages lost the rest. I made it fast, and easy for AI to quote.
+summary: Google’s AI answered legal questions before people reached the firm’s site, and slow pages lost the rest. Hired for marketing, I took on the redesign and made it fast, and easy for AI to quote.
 results: Conversion rate 4% → 9% · weekly users 851 → 1,795 · load time 2.1s → 1.1s
 problem: Google AI Overviews answered people’s questions before they reached the site, and slow pages lost many of the rest.
 role: I led web design and front end. I merged two design systems into one set of tokens, optimized the front end and restructured the information architecture for AI search.
@@ -33,8 +33,6 @@ story:
         alt: A hotel room downtown
         size: third
         caption: At a downtown hotel
-  - label: My role
-    answer: The firm had no UX designer. Hired for marketing, I took on web design and front end, where we were losing people.
   - label: What I rebuilt
     answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost. Then I merged two design systems into one set of tokens.
     media:
