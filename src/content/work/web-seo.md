@@ -44,9 +44,8 @@ story:
     answer: Write for the first reader, the AI. I regrouped the site into 7 pillar topics and made an article template AI can quote.
     media:
       - placeholder: 'Image · pillar and cluster map'
-        size: half
-      - placeholder: 'Image · article template: Key takeaways, headings, FAQ'
-        size: half
+      - src: /work/web-seo/article-template.webp
+        alt: 'The article template, annotated: a Key takeaways box written to be cited in AI Overviews, early links back to pillar pages, a table of contents answering long-tail and People Also Ask questions, a clear call-to-action button, toggle FAQs that add Schema markup, and links to official sources'
   - label: Turning readers into clients
     answer: Most clients called, so I pinned our phone number to the top bar. Many would rather not talk, so every article also has a contact form halfway and at the end.
     media:
