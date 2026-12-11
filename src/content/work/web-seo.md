@@ -47,11 +47,11 @@ story:
       - src: /work/web-seo/article-template.webp
         alt: 'The article template, annotated: a Key takeaways box written to be cited in AI Overviews, early links back to pillar pages, a table of contents answering long-tail and People Also Ask questions, a clear call-to-action button, toggle FAQs that add Schema markup, and links to official sources'
   - label: Turning readers into clients
-    answer: Most clients called, so I pinned our phone number to the top bar. Many would rather not talk, so every article also has a contact form halfway and at the end.
+    answer: Most clients called, so I pinned our phone number to the top bar. Many would rather not talk, so every article also has a contact button halfway and at the end that opens a form.
     media:
       - placeholder: 'Image · phone number pinned in the top bar (mobile)'
         size: half
-      - placeholder: 'Image · contact form inside an article'
+      - placeholder: 'Image · contact button in an article, opening the form'
         size: half
 stat: 4% → 9%
 statLabel: of visitors became clients, March to May 2026 (HubSpot)
@@ -115,7 +115,7 @@ AI search reads the page before people do, so I designed for it.
 
 ## Turning readers into clients
 
-Most new clients phoned the firm, so I pinned the phone number to the top bar on every page. Plenty of people would rather not talk on the phone, so every article also has a contact form halfway through and at the end, and the firm calls them back. GA4 showed which articles led to which services, so each one points readers to the right service page.
+Most new clients phoned the firm, so I pinned the phone number to the top bar on every page. Plenty of people would rather not talk on the phone, so every article also has a contact button halfway through and at the end. It opens a short form, and the firm calls them back. GA4 showed which articles led to which services, so each one points readers to the right service page.
 
 ## The numbers
 
