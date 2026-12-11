@@ -19,9 +19,9 @@ story:
     media:
       - demo: web-seo-ai-run
   - label: What I found
-    answer: We hadn’t lost our ranking, we’d lost the click. Our best clients searched by day from the airport, some just held at customs, or a downtown hotel, then walked in. Searchers overseas weren’t our clients.
+    answer: We hadn’t lost our ranking, we’d lost the click. Our best clients searched by day, at the airport, just held at customs, or at a downtown hotel. Then they called, in a hurry to book a time.
     media:
-      - placeholder: 'Image · who searches: at the airport, at a downtown hotel, overseas'
+      - demo: web-seo-who
   - label: My role
     answer: The firm had no UX designer. Hired for marketing, I took on web design and front end, where we were losing people.
   - label: What I rebuilt
@@ -69,7 +69,7 @@ The few who did click waited 2.1 seconds for the main content. 60% of them left 
 
 Search Console showed the firm hadn’t lost its ranking. It had lost the click. Lighthouse measured a 2.1-second load for the main content, GA4 showed 60% of visitors leaving the landing page, and HubSpot showed almost no one filling in the contact form. The old site also had no semantic tags or structured data for AI search to read.
 
-The data also showed who our clients really were. Most visits came in the daytime. Many new clients searched from the airport, some right after being held at customs, or from a downtown hotel after check-in, then walked over. Plenty of people overseas found the site too, but they usually weren’t clients the firm could serve.
+The data also showed who our clients really were. Most visits came in the daytime. Many new clients searched from the airport, some right after being held at customs, or from a downtown hotel after check-in. Then they called the firm, in a hurry to book a time.
 
 ## My role
 

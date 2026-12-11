@@ -1,0 +1,33 @@
+---
+// Web SEO "What I found", full row, still. Three of Jan's photos of where the firm's
+// best clients were when they searched: at the airport, just held at customs, at a
+// downtown hotel. Portrait, in one row, a little staggered on purpose.
+const photos = [
+  { src: '/work/web-seo/who-airport.webp', alt: 'A traveller waiting alone at an airport gate', caption: 'At the airport', y: 0 },
+  { src: '/work/web-seo/who-customs.webp', alt: 'A desk phone by a window', caption: 'Just held at customs', y: 44 },
+  { src: '/work/web-seo/who-hotel.webp', alt: 'A hotel room downtown', caption: 'At a downtown hotel', y: 16 },
+];
+---
+<div class="sw">
+  {photos.map((p) => (
+    <figure class="sw-item" style={`--y:${p.y}px`}>
+      <img src={p.src} alt={p.alt} loading="lazy" decoding="async" />
+      <figcaption>{p.caption}</figcaption>
+    </figure>
+  ))}
+</div>
+
+<style>
+  .sw {
+    height: 460px; box-sizing: border-box; display: flex; justify-content: center; align-items: flex-start; gap: 28px;
+    padding: 36px 48px 0; background: var(--stage-alt); font-family: var(--font-sans);
+  }
+  .sw-item { margin: 0; width: 190px; transform: translateY(var(--y)); }
+  .sw-item img { display: block; width: 100%; aspect-ratio: 5 / 8; object-fit: cover; border: 1px solid var(--line); }
+  .sw-item figcaption { margin-top: 8px; font-size: var(--text-tag); font-weight: 600; color: var(--ink); }
+
+  @media (max-width: 599px) {
+    .sw { height: auto; gap: 10px; padding: 24px 16px 40px; }
+    .sw-item { width: 31%; transform: translateY(calc(var(--y) / 2)); }
+  }
+</style>
