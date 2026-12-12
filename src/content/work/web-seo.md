@@ -7,15 +7,15 @@ year: '2026'
 tag: Live
 order: 3
 stage: ochre
-short: Conversion rate 4% → 9%, load time 2.1s → 1.1s
-metric: I merged two design systems, sped up the front end and restructured the site for AI search. Conversion rate 4% → 9%, weekly users 851 → 1,795, load time 2.1s → 1.1s.
+short: Conversion rate 4% → 9%, page speed 6.7s → 0.7s
+metric: I merged two design systems, sped up the front end and restructured the site for AI search. Conversion rate 4% → 9%, weekly users 851 → 1,795, Speed Index 6.7s → 0.7s.
 summary: Google’s AI answered legal questions before people reached the firm’s site, and slow pages lost the rest. Hired for marketing, I took on the redesign and made it fast, and easy for AI to quote.
-results: Conversion rate 4% → 9% · weekly users 851 → 1,795 · load time 2.1s → 1.1s
+results: Conversion rate 4% → 9% · weekly users 851 → 1,795 · Speed Index 6.7s → 0.7s
 problem: Google AI Overviews answered people’s questions before they reached the site, and slow pages lost many of the rest.
 role: I led web design and front end. I merged two design systems into one set of tokens, optimized the front end and restructured the information architecture for AI search.
 story:
   - label: The problem I fell for
-    answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview filled the first screen, and our page took 2.1 seconds to load.'
+    answer: 'The firm still ranked #1, but fewer people clicked. Google’s AI Overview filled the first screen, and our page took 6.7 seconds to show up.'
     media:
       - demo: web-seo-ai-run
   - label: What I found
@@ -36,7 +36,7 @@ story:
   - label: Earning the owner’s trust
     answer: The owner feared a new theme would cost our ranking. So I rebuilt on a staging site, audited the code with AI and moved only once nothing was lost.
   - label: What I rebuilt
-    answer: People in a hurry won’t wait 2.1 seconds. Two design systems were bloating every page, so I merged them into one set of tokens, cut the extra CSS and set rules for every image. Pages now load in about half the time.
+    answer: People in a hurry won’t wait 6.7 seconds. Two design systems were bloating every page, so I merged them into one set of tokens, cut the extra CSS and set rules for every image. Pages now show up almost ten times faster.
     media:
       - src: /work/web-seo/figma-library.webp
         alt: 'The merged Figma library: shared icon assets, Primary colour variables from 50 to 700 with #CC8800 at 500, and typography variables for desktop and mobile'
@@ -56,8 +56,8 @@ story:
 stat: 4% → 9%
 statLabel: of visitors became clients, March to May 2026 (HubSpot)
 flagItems:
-  - value: 2.1s → 1.1s
-    label: load time (LCP)
+  - value: 6.7s → 0.7s
+    label: Speed Index, how fast the page shows up (Lighthouse)
   - value: 851 → 1,795
     label: weekly users in 8 weeks (GA4)
 flagNote: Bounce rate fell from 60% to 40%. The site now appears in AI Overviews and People Also Ask, and HubSpot traces new leads to AI referrals.
@@ -81,11 +81,11 @@ stageImageDark: /work/web-seo/stage-bg-dark.webp
 
 The firm still ranked #1 on Google, and impressions held. But fewer people clicked. Google’s AI Overview now filled the first screen and answered the question before anyone reached the site.
 
-The few who did click waited 2.1 seconds for the main content. 60% of them left the landing page, and almost no one filled in the contact form.
+The few who did click waited 6.7 seconds for the page to show up. 60% of them left the landing page, and almost no one filled in the contact form.
 
 ## What I found
 
-Search Console showed the firm hadn’t lost its ranking. It had lost the click. Lighthouse measured a 2.1-second load for the main content, GA4 showed 60% of visitors leaving the landing page, and HubSpot showed almost no one filling in the contact form. The old site also had no semantic tags or structured data for AI search to read.
+Search Console showed the firm hadn’t lost its ranking. It had lost the click. Lighthouse measured a Speed Index of 6.7 seconds, GA4 showed 60% of visitors leaving the landing page, and HubSpot showed almost no one filling in the contact form. The old site also had no semantic tags or structured data for AI search to read.
 
 The data also showed who our clients really were. Most visits came in the daytime. Many new clients searched from the airport, some right after being held at customs, or from a downtown hotel after check-in. Then they called the firm, in a hurry to book a time. They did click, but only on what the AI suggested, a government site or another law firm. Few scrolled down to the firm’s #1 result.
 
@@ -121,7 +121,8 @@ Most new clients phoned the firm, so I pinned the phone number to the top bar on
 
 - **Conversion rate 4% → 9%** (HubSpot, March to May 2026): more website visitors became clients.
 - **Weekly active users 851 → 1,795** in 8 weeks (GA4).
-- **2.1s → 1.1s** load time (Largest Contentful Paint).
+- **6.7s → 0.7s** Speed Index (Lighthouse): how fast the page shows up.
+- **2.1s → 1.1s** Largest Contentful Paint: when the biggest piece of content appears.
 - **60% → 40%** bounce rate.
 
 The site now shows up in AI Overviews and People Also Ask, and HubSpot traces new leads to AI citations.
