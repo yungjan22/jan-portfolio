@@ -33,6 +33,7 @@ const work = defineCollection({
     // Without them, labelled placeholders render instead.
     hero: z.string().optional(),
     heroDemo: z.string().optional(), // coded animation in src/components/demos/ (wins over hero)
+    cardDemo: z.string().optional(), // coded animation for the home-page card only (the lightbox keeps hero / heroDemo)
     heroVideo: z.string().optional(), // short silent looping clip URL (wins over hero image)
     before: z.string().optional(),
     after: z.string().optional(),

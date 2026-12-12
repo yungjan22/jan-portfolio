@@ -75,6 +75,7 @@ timeline: Dec 2025 – Apr 2026
 platform: Responsive website
 platformSub: in several languages
 hero: /work/web-seo/hero.webp
+cardDemo: web-seo-overview
 alt:
   hero: 'The rebuilt Thomas Wang & Associates site on a desktop, next to a Google AI Overview citing the firm and a HubSpot chart of conversion rate rising, with a new contact created from an AI referral by Gemini'
 stageImage: /work/web-seo/stage-bg-light.webp
