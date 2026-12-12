@@ -1,4 +1,5 @@
 ---
+draft: true # hidden on the live site until the new BenQ post is ready; still on the staging branch
 title: BenQ Ergo Monitor Arm
 subtitle: User behaviour that shaped the design of an ergo monitor arm
 category: Hardware · Physical product
