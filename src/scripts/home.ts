@@ -18,6 +18,23 @@ const pos = dialog.querySelector<HTMLElement>('[data-pos]')!;
 const profiles = Array.from(dialog.querySelectorAll<HTMLElement>('[data-profile]'));
 let opener: HTMLElement | null = null;
 
+// Each project has its own link: /#<slug> (e.g. /#web-seo) opens its profile.
+// While a profile is open the address shows its link, so it can be copied and shared.
+const ids = new Set(profiles.map((p) => p.dataset.profile!));
+const projectFromHash = () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  return ids.has(id) ? id : null;
+};
+const setHash = (id: string | null) => {
+  if (id) {
+    if (location.hash !== `#${id}`) history.replaceState(history.state, '', `#${id}`);
+  } else if (projectFromHash()) {
+    // Closing: drop the project link, leave any other address alone.
+    history.replaceState(history.state, '', location.pathname + location.search);
+  }
+};
+const cardFor = (id: string) => document.querySelector<HTMLElement>(`[data-open="${CSS.escape(id)}"]`);
+
 function show(id: string) {
   profiles.forEach((p, i) => {
     const on = p.dataset.profile === id;
@@ -28,6 +45,7 @@ function show(id: string) {
     }
   });
   body.scrollTop = 0;
+  setHash(id);
 }
 
 function open(id: string, from: HTMLElement) {
@@ -39,6 +57,7 @@ function open(id: string, from: HTMLElement) {
 }
 
 dialog.addEventListener('close', () => {
+  setHash(null);
   document.documentElement.style.overflow = '';
   document.querySelectorAll('.sel.is-selected').forEach((s) => s.classList.remove('is-selected'));
   opener?.focus();
@@ -81,6 +100,21 @@ document.addEventListener('click', (e) => {
     document.querySelectorAll('.sel.is-selected').forEach((s) => s.classList.remove('is-selected'));
   }
 });
+
+// ---------- Project links: /#<slug> ----------
+function openFromHash() {
+  const id = projectFromHash();
+  if (!id) {
+    if (dialog.open) dialog.close();
+    return;
+  }
+  const card = cardFor(id);
+  card?.closest<HTMLElement>('.sel')?.scrollIntoView({ block: 'center' });
+  if (dialog.open) show(id);
+  else open(id, card ?? document.body);
+}
+openFromHash();
+window.addEventListener('hashchange', openFromHash);
 
 // ---------- Scroll-spy ----------
 const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-spy]'));
