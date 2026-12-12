@@ -145,6 +145,16 @@ const basics = [
   <span class="t-label pf-prompt">{d.lessonLabel ?? 'What I’d do differently'}</span>
   <p class="t-answer">{d.lesson.split(/(#[0-9A-Fa-f]{6})\b/).map((part) => /^#[0-9A-Fa-f]{6}$/.test(part) ? <span class="swatch-chip"><span class="swatch" style={`--c:${part}`} aria-hidden="true"></span>{part.toUpperCase()}</span> : part)}</p>
 </section>
+{d.lessonMedia && (
+  <div class="pf-media">
+    {d.lessonMedia.map((m) => (
+      <figure class:list={['pf-media__item', { 'is-half': m.size === 'half', 'is-third': m.size === 'third' }]}>
+        {m.demo ? <Demo name={m.demo} /> : m.src ? <img src={m.src} alt={m.alt ?? ''} loading="lazy" decoding="async" /> : m.placeholder ? <Shot placeholder={m.placeholder} class="pf-media__slot" /> : null}
+        {m.caption && <figcaption class="pf-media__cap">{m.caption}</figcaption>}
+      </figure>
+    ))}
+  </div>
+)}
 
 <section class="pf-sec">
   <span class="t-label pf-prompt">The basics</span>

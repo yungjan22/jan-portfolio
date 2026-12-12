@@ -62,6 +62,9 @@ flagItems:
 flagNote: Bounce rate fell from 60% to 40%. The site now appears in AI Overviews and People Also Ask, and HubSpot traces new leads to AI referrals.
 lessonLabel: What I’d do differently
 lesson: 'The brand’s #CC8800 on white fails contrast (about 3:1, text needs 4.5:1). The owner kept it, so I used navy and white where I could. Next time I’d show what it does to readers, not just the ratio.'
+lessonMedia:
+  - src: /work/web-seo/before-after.webp
+    alt: 'Before and after: the old site with a teal header and a map, and the rebuilt site with a white navigation bar, a navy panel with white text, and the gold Book Consultation button'
 closing: In an interview I’ll show you the token merge, the article template and the Lighthouse runs.
 client: Thomas Wang & Associates, a law firm in Vancouver
 roleTitle: Technical Designer

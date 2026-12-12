@@ -69,6 +69,10 @@ const work = defineCollection({
         }),
       )
       .optional(),
+    // Images right after the lesson ("What I'd do differently"), same shape as story media
+    lessonMedia: z
+      .array(z.object({ src: z.string().optional(), alt: z.string().optional(), demo: z.string().optional(), placeholder: z.string().optional(), size: z.enum(['full', 'half', 'third']).optional(), caption: z.string().optional() }))
+      .optional(),
     // Full-width media (e.g. a demo video) right before the Green flag
     flagLeadMedia: z.array(z.object({ src: z.string().optional(), video: z.string().optional(), alt: z.string().optional() })).optional(),
     flagItems: z.array(z.object({ value: z.string(), label: z.string() })).optional(), // Smaller results beside the big stat
