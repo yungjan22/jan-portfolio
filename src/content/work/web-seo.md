@@ -71,7 +71,9 @@ teamSub: the owner, a marketing consultant and a technical advisor
 timeline: Dec 2025 – Apr 2026
 platform: Responsive website
 platformSub: in several languages
-heroDemo: web-seo-overview
+hero: /work/web-seo/hero.webp
+alt:
+  hero: 'The rebuilt Thomas Wang & Associates site on a desktop, next to a Google AI Overview citing the firm and a HubSpot chart of conversion rate rising, with a new contact created from an AI referral by Gemini'
 stageImage: /work/web-seo/stage-bg-light.webp
 stageImageDark: /work/web-seo/stage-bg-dark.webp
 ---
