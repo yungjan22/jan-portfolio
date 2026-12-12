@@ -1,0 +1,32 @@
+---
+// Web SEO, "Turning readers into clients", half row, square, still.
+// The contact button from the firm's articles, on Jan's photo (contact-bg.webp).
+// The button colour is the firm's brand gold (content, not portfolio UI).
+---
+<div class="wk">
+  <div class="wk-card" role="img" aria-label="An article's call to action: Need trusted counsel for your hearing? with a Contact Our Legal Team button that opens the contact form.">
+    <p class="wk-q" aria-hidden="true">Need Trusted Counsel for Your Hearing?</p>
+    <span class="wk-btn" aria-hidden="true">Contact Our Legal Team</span>
+  </div>
+</div>
+
+<style>
+  .wk {
+    --twa-gold: #C8922E;
+    --twa-paper: #FFFFFF;
+    --twa-ink: #1A1A1A;
+
+    aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 8%;
+    background: var(--stage) url('/work/web-seo/contact-bg.webp') center / cover no-repeat;
+  }
+  .wk-card {
+    display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 28px 30px;
+    border-radius: 14px; background: var(--twa-paper); box-shadow: 0 18px 40px rgb(0 0 0 / 0.25);
+    font-family: Inter, system-ui, var(--font-sans);
+  }
+  .wk-q { font-size: 14.5px; color: var(--twa-ink); text-align: center; }
+  .wk-btn {
+    padding: 14px 26px; border-radius: 999px; background: var(--twa-gold); color: var(--twa-paper);
+    font-size: 14px; font-weight: 600; white-space: nowrap;
+  }
+</style>

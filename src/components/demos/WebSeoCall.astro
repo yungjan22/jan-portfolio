@@ -1,0 +1,132 @@
+---
+// Web SEO, "Turning readers into clients", half row, square, animated.
+// The top half of the firm's mobile site (no phone frame): the phone number pinned in
+// the top bar. A tap lands on it and the screen switches to the phone's calling screen,
+// holds, then comes back. Loops while in view; reduced motion shows the site only.
+// Background is Jan's photo (call-bg.webp). The firm's brand colours below are content
+// (a picture of the client's site), not portfolio UI, so they live here as local values.
+const phone = '+1 (604) 558 1813';
+---
+<div class="wc" data-wc-play>
+  <div class="wc-screen" role="img" aria-label={`The firm's mobile site with its phone number pinned in the top bar. Tapping it opens the phone's calling screen for ${phone}.`}>
+    <div class="wc-site" aria-hidden="true">
+      <header class="wc-bar">
+        <span class="wc-logo"><b>Thomas Wang</b><b>&amp; Associates</b><small>Immigration</small></span>
+        <span class="wc-tel">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" /></svg>
+          <i class="wc-tap"></i>
+        </span>
+        <span class="wc-menu"><i></i><i></i><i></i></span>
+      </header>
+      <div class="wc-hero"></div>
+      <p class="wc-title">2026 Canada Digital Nomad Guide | Entry Requirements &amp; Document Preparation</p>
+      <p class="wc-date">May 27, 2026</p>
+      <p class="wc-lines"><i></i><i></i><i></i><i></i></p>
+    </div>
+
+    <div class="wc-call" aria-hidden="true">
+      <p class="wc-calling">calling…</p>
+      <p class="wc-name">Thomas Wang &amp; Associates</p>
+      <p class="wc-num">{phone}</p>
+      <div class="wc-keys">
+        {['mute', 'keypad', 'audio', 'add call', 'FaceTime', 'contacts'].map((k) => <span><i></i>{k}</span>)}
+      </div>
+      <span class="wc-end"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 9c-1.6 0-3.15.25-4.6.72v3.1a1 1 0 0 1-.56.9 11.5 11.5 0 0 0-2.66 1.85 1 1 0 0 1-1.41 0L.29 13.08a1 1 0 0 1 0-1.41A16.9 16.9 0 0 1 12 7c4.5 0 8.6 1.75 11.71 4.67a1 1 0 0 1 0 1.41l-2.48 2.49a1 1 0 0 1-1.41 0 11.5 11.5 0 0 0-2.66-1.85 1 1 0 0 1-.56-.9v-3.1A15 15 0 0 0 12 9z" /></svg></span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .wc {
+    /* Client brand (content): orange wordmark and phone icon, navy headings. */
+    --twa-orange: #D9822B;
+    --twa-navy: #1F2A44;
+    --twa-paper: #FFFFFF;
+    --ios-bg: #1C1C1E;
+    --ios-key: #3A3A3C;
+    --ios-red: #FF3B30;
+    --ios-text: #FFFFFF;
+
+    position: relative; aspect-ratio: 1 / 1; overflow: hidden; display: flex; justify-content: center;
+    background: var(--stage) url('/work/web-seo/call-bg.webp') center / cover no-repeat;
+  }
+  .wc-screen {
+    position: relative; width: 62%; margin-top: 11%; height: 110%; border-radius: 30px; overflow: hidden;
+    background: var(--twa-paper); box-shadow: 0 18px 40px rgb(0 0 0 / 0.35);
+  }
+  .wc-site { padding: 16px 16px 0; font-family: Georgia, 'Times New Roman', serif; }
+  .wc-bar { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid rgb(0 0 0 / 0.08); }
+  .wc-logo { display: flex; flex-direction: column; line-height: 1; color: var(--twa-orange); margin-right: auto; }
+  .wc-logo b { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+  .wc-logo b + b { font-size: 11.5px; }
+  .wc-logo small { font-family: var(--font-sans); font-size: 7px; letter-spacing: 0.24em; text-transform: uppercase; margin-top: 3px; }
+  .wc-tel { position: relative; display: grid; place-items: center; width: 34px; height: 34px; }
+  .wc-tel svg { fill: var(--twa-orange); }
+  /* A fingertip: a soft grey dot that presses onto the icon. */
+  .wc-tap {
+    position: absolute; inset: -6px; border-radius: 50%; background: rgb(120 120 120 / 0.35); border: 2px solid rgb(255 255 255 / 0.9);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.25); opacity: 0; transform: scale(1.4);
+  }
+  [data-step='1'] .wc-tap { animation: wc-tap 600ms ease-out forwards; }
+  [data-step='1'] .wc-tel svg { transform: scale(0.88); transition: transform 150ms ease 250ms; }
+  .wc-menu { display: flex; flex-direction: column; justify-content: center; gap: 4px; width: 30px; height: 30px; padding: 0 7px; box-sizing: border-box; border: 1.5px solid var(--twa-navy); border-radius: 4px; }
+  .wc-menu i { height: 1.5px; background: var(--twa-navy); }
+  .wc-hero { height: 96px; margin-top: 14px; border-radius: 10px; background: url('/work/web-seo/who-airport.webp') center 30% / cover; }
+  .wc-title { margin-top: 14px; font-size: 17px; font-weight: 700; line-height: 1.3; color: var(--twa-navy); }
+  .wc-date { margin-top: 10px; font-family: var(--font-sans); font-size: 12px; font-weight: 600; color: var(--twa-orange); }
+  .wc-lines { display: flex; flex-direction: column; gap: 9px; margin-top: 18px; }
+  .wc-lines i { height: 7px; border-radius: 4px; background: rgb(0 0 0 / 0.1); }
+  .wc-lines i:last-child { width: 70%; }
+
+  /* The phone's calling screen, generic iOS-style. */
+  .wc-call {
+    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; padding-top: 34px;
+    background: var(--ios-bg); color: var(--ios-text); font-family: -apple-system, system-ui, var(--font-sans);
+    opacity: 0; transform: translateY(12px); pointer-events: none;
+  }
+  [data-step='2'] .wc-call { opacity: 1; transform: none; transition: opacity 350ms ease, transform 350ms ease; }
+  .wc-calling { font-size: 12px; opacity: 0.7; }
+  .wc-name { margin-top: 6px; font-size: 20px; font-weight: 400; text-align: center; padding: 0 12px; line-height: 1.2; }
+  .wc-num { margin-top: 4px; font-size: 12px; opacity: 0.7; }
+  .wc-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 18px; margin-top: 30px; }
+  .wc-keys span { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 9px; opacity: 0.9; }
+  .wc-keys i { width: 42px; height: 42px; border-radius: 50%; background: var(--ios-key); }
+  .wc-end { display: grid; place-items: center; width: 48px; height: 48px; margin-top: 26px; border-radius: 50%; background: var(--ios-red); }
+  .wc-end svg { fill: var(--ios-text); }
+
+  @keyframes wc-tap { 0% { opacity: 0; transform: scale(1.4); } 35% { opacity: 1; transform: scale(1); } 75% { opacity: 1; transform: scale(0.92); } 100% { opacity: 0; transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .wc * { animation: none !important; transition: none !important; } }
+  @media (max-width: 599px) {
+    .wc-screen { width: 70%; }
+    .wc-call { padding-top: 26px; }
+    .wc-keys { gap: 10px 14px; margin-top: 20px; }
+    .wc-keys i { width: 36px; height: 36px; }
+    .wc-end { margin-top: 16px; width: 42px; height: 42px; }
+  }
+</style>
+
+<script>
+  // Site (0) → tap on the phone number (1) → calling screen (2) → back. Only while in view.
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll<HTMLElement>('[data-wc-play]').forEach((el) => {
+    let timers: number[] = [];
+    let running = false;
+    const at = (ms: number, fn: () => void) => timers.push(window.setTimeout(fn, ms));
+    const set = (n: number) => { el.dataset.step = String(n); };
+    const stop = () => { timers.forEach(clearTimeout); timers = []; set(0); };
+    const run = () => {
+      timers.forEach(clearTimeout); timers = [];
+      set(0);
+      at(1600, () => set(1));
+      at(2200, () => set(2));
+      at(5800, () => set(0));
+      at(7000, run);
+    };
+    set(0);
+    new IntersectionObserver(([e]) => {
+      if (still.matches) return stop();
+      if (e.isIntersecting && !running) { running = true; run(); }
+      else if (!e.isIntersecting && running) { running = false; stop(); }
+    }, { threshold: 0.4 }).observe(el);
+  });
+</script>

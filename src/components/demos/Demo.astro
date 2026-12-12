@@ -9,8 +9,10 @@ import SparkModes from './SparkModes.astro';
 import SparkSelect from './SparkSelect.astro';
 import SparkLevel from './SparkLevel.astro';
 import WebSeoAiRun from './WebSeoAiRun.astro';
+import WebSeoCall from './WebSeoCall.astro';
+import WebSeoContact from './WebSeoContact.astro';
 
-const demos = { 'spark-logo': SparkLogo, 'qin-defect-chart': QinDefectChart, 'web-seo-overview': WebSeoOverview, 'qin-alert': QinAlert, 'spark-modes': SparkModes, 'spark-select': SparkSelect, 'spark-level': SparkLevel, 'web-seo-ai-run': WebSeoAiRun } as const;
+const demos = { 'spark-logo': SparkLogo, 'qin-defect-chart': QinDefectChart, 'web-seo-overview': WebSeoOverview, 'qin-alert': QinAlert, 'spark-modes': SparkModes, 'spark-select': SparkSelect, 'spark-level': SparkLevel, 'web-seo-ai-run': WebSeoAiRun, 'web-seo-call': WebSeoCall, 'web-seo-contact': WebSeoContact } as const;
 export type DemoName = keyof typeof demos;
 
 interface Props {

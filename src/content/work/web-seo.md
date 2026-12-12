@@ -49,9 +49,9 @@ story:
   - label: Turning readers into clients
     answer: Most clients called, so I pinned our phone number to the top bar. Many would rather not talk, so every article also has a contact button halfway and at the end that opens a form.
     media:
-      - placeholder: 'Image · phone number pinned in the top bar (mobile)'
+      - demo: web-seo-call
         size: half
-      - placeholder: 'Image · contact button in an article, opening the form'
+      - demo: web-seo-contact
         size: half
 stat: 4% → 9%
 statLabel: of visitors became clients, March to May 2026 (HubSpot)
