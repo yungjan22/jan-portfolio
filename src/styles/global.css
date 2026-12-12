@@ -471,6 +471,7 @@ button.btn-primary { border: 0; cursor: pointer; font-family: inherit; }
 .card__img:has(.shot--demo, .shot--video), .pf-stage:has(.shot--demo, .shot--video) { padding: 0; align-items: stretch; }
 /* A cover image fills the whole stage, edge to edge (placeholders keep the inset frame). */
 .card__img:has(> .shot img), .pf-stage:has(> .shot img) { padding: 0; align-items: stretch; }
+.pf-stage:has(> .shot img) { height: auto; aspect-ratio: 4 / 3; }
 :is(.card__img, .pf-stage) > .shot:has(img) { border: 0; }
 :is(.card__img, .pf-stage) > .shot img { object-position: center; }
 /* GitHub Spark's logo hero fills a 16:9 stage at every width. */
