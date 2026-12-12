@@ -41,9 +41,8 @@ story:
       - src: /work/web-seo/figma-library.webp
         alt: 'The merged Figma library: shared icon assets, Primary colour variables from 50 to 700 with #CC8800 at 500, and typography variables for desktop and mobile'
   - label: The call I’m proudest of
-    answer: Write for the first reader, the AI. I regrouped the site into 7 pillar topics and made an article template AI can quote.
+    answer: 'Write for the first reader, the AI. I designed an article template it can quote: a short answer up top, questions as headings, and FAQs marked up for search.'
     media:
-      - placeholder: 'Image · pillar and cluster map'
       - src: /work/web-seo/article-template.webp
         alt: 'The article template, annotated: a Key takeaways box written to be cited in AI Overviews, early links back to pillar pages, a table of contents answering long-tail and People Also Ask questions, a clear call-to-action button, toggle FAQs that add Schema markup, and links to official sources'
   - label: Turning readers into clients
@@ -62,7 +61,7 @@ flagItems:
     label: weekly users in 8 weeks (GA4)
 flagNote: Bounce rate fell from 60% to 40%. The site now appears in AI Overviews and People Also Ask, and HubSpot traces new leads to AI referrals.
 lessonLabel: What I’d do differently
-lesson: '#CC8800 on white fails contrast (about 3:1, text needs 4.5:1). The owner kept it, so I used navy and white where I could. Next time I’d show what it does to readers, not just the ratio.'
+lesson: 'The brand’s #CC8800 on white fails contrast (about 3:1, text needs 4.5:1). The owner kept it, so I used navy and white where I could. Next time I’d show what it does to readers, not just the ratio.'
 closing: In an interview I’ll show you the token merge, the article template and the Lighthouse runs.
 client: Thomas Wang & Associates, a law firm in Vancouver
 roleTitle: Technical Designer
@@ -129,7 +128,7 @@ The site now shows up in AI Overviews and People Also Ask, and HubSpot traces ne
 
 ## What I’d do differently
 
-<span class="swatch-chip"><span class="swatch" style="--c:#CC8800" aria-hidden="true"></span>#CC8800</span> on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
+The brand’s <span class="swatch-chip"><span class="swatch" style="--c:#CC8800" aria-hidden="true"></span>#CC8800</span> on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
 
 ## What I learned
 
