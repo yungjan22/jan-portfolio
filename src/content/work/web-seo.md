@@ -62,7 +62,7 @@ flagItems:
     label: weekly users in 8 weeks (GA4)
 flagNote: Bounce rate fell from 60% to 40%. The site now appears in AI Overviews and People Also Ask, and HubSpot traces new leads to AI referrals.
 lessonLabel: What I’d do differently
-lesson: Our brand orange on white fails contrast (about 3:1, text needs 4.5:1). The owner kept it, so I used navy and white where I could. Next time I’d show what it does to readers, not just the ratio.
+lesson: '#CC8800 on white fails contrast (about 3:1, text needs 4.5:1). The owner kept it, so I used navy and white where I could. Next time I’d show what it does to readers, not just the ratio.'
 closing: In an interview I’ll show you the token merge, the article template and the Lighthouse runs.
 client: Thomas Wang & Associates, a law firm in Vancouver
 roleTitle: Technical Designer
@@ -129,7 +129,7 @@ The site now shows up in AI Overviews and People Also Ask, and HubSpot traces ne
 
 ## What I’d do differently
 
-Our brand orange (#cc8800) on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
+<span class="swatch-chip"><span class="swatch" style="--c:#CC8800" aria-hidden="true"></span>#CC8800</span> on white reads at about 3:1, under the 4.5:1 that text needs. The owner wouldn’t change it, so I used navy with white text wherever I could. Next time I’d show what low contrast does to real readers, not just the ratio.
 
 ## What I learned
 

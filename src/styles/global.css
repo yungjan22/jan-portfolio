@@ -481,3 +481,7 @@ button.btn-primary { border: 0; cursor: pointer; font-family: inherit; }
   .card__title { grid-row: 2; }
   .card__desc { grid-column: 1; grid-row: 3; }
 }
+
+/* A colour named in copy: a small square of the colour before its hex value. */
+.swatch-chip { white-space: nowrap; }
+.swatch { display: inline-block; width: 0.72em; height: 0.72em; margin-right: 0.22em; vertical-align: 0.02em; background: var(--c); border: 1px solid var(--line); }
